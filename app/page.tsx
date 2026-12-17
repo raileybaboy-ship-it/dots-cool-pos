@@ -4,7 +4,7 @@ import { useState, useEffect, useRef, useCallback } from "react";
 import html2canvas from "html2canvas-pro";
 
 const GOOGLE_SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbz9vHmEd3QL6uwQHB5h_OiIEC78x7JxUJ5eGHH1J_aiXR-PNWtsq-WRTEeE_Hxh_LAVJQ/exec";
+  "https://script.google.com/macros/s/AKfycbyzSPl8MYTHUL7-d0Pi3JUdAchgwYENCzX9ws-jzTLkvqJxU6GSUxo9I8tFjYkM080nNg/exec";
 const PWDCARE_VERIFY_URL =
   "https://pwd.doh.gov.ph/tbl_pwd_id_verificationlist.php";
 
