@@ -481,7 +481,7 @@ function DotsCoolPOS({
   const MENU = [...BASE_SIZES, ...dbCombos];
   const FLAVORS = [
     "Mocha", "Ube", "Bubblegum", "Vanilla", "Mango", "Strawberry",
-    "Pistachio", "Matcha", "Cookies 'n Creme", "Cotton Candy", "Chocolate",
+    "Pistachio", "Matcha", "Cookies 'n Creme", "Cotton Candy", "Chocolate", "Cheese",
   ];
   const ADD_ONS = [
     "Sprinkles", "Mini Mallows", "Pop Rocks", "Chocolate Syrup", "Strawberry Syrup",
