@@ -1,0 +1,9 @@
+{
+  "name": "Dots Cool POS",
+  "short_name": "Dots Cool",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F0FC",
+  "theme_color": "#9B51E0",
+  "icons": []
+}
