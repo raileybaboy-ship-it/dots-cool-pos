@@ -1,4 +1,4 @@
-const CACHE_NAME = "dots-cool-pos-v4";
+const CACHE_NAME = "dots-cool-pos-v5";
 const CORE_FILES = ["/", "/manifest.json", "/gcash-qr.jpg"];
 
 self.addEventListener("install", (event) => {
